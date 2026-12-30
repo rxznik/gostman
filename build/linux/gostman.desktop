@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Name=gostman
+Comment=Desktop API client
+Exec=gostman
+Terminal=false
+Type=Application
+Icon=gostman
+Categories=Development;
+StartupWMClass=gostman

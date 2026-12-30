@@ -1,0 +1,10 @@
+/bin/
+/frontend/node_modules/
+/frontend/dist/*
+!/frontend/dist/.gitkeep
+*.syso
+*.test
+*.out
+.DS_Store
+.task/
+.wails/

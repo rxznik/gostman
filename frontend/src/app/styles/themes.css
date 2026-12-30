@@ -1,0 +1,90 @@
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #1e1f24;
+  --bg-sidebar: #191a1e;
+  --bg-header: #15161a;
+  --bg-elevated: #26282e;
+  --bg-hover: #2e3038;
+  --border: #33353d;
+  --text: #e4e6eb;
+  --text-muted: #9a9eaa;
+  --accent: #8b7cf6;
+  --accent-text: #ffffff;
+  --accent-soft: rgb(139 124 246 / 16%);
+  --danger: #f07178;
+  --overlay: rgb(0 0 0 / 55%);
+  --shadow: rgb(0 0 0 / 40%);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --bg: #ffffff;
+  --bg-sidebar: #f5f6f8;
+  --bg-header: #eceef2;
+  --bg-elevated: #ffffff;
+  --bg-hover: #e6e8ee;
+  --border: #d8dbe2;
+  --text: #1f2329;
+  --text-muted: #646b78;
+  --accent: #6a4fe0;
+  --accent-text: #ffffff;
+  --accent-soft: rgb(106 79 224 / 12%);
+  --danger: #c62f3d;
+  --overlay: rgb(20 22 28 / 35%);
+  --shadow: rgb(20 22 28 / 18%);
+}
+
+[data-theme='dracula'] {
+  color-scheme: dark;
+  --bg: #282a36;
+  --bg-sidebar: #21222c;
+  --bg-header: #191a21;
+  --bg-elevated: #343746;
+  --bg-hover: #44475a;
+  --border: #44475a;
+  --text: #f8f8f2;
+  --text-muted: #a4acd6;
+  --accent: #bd93f9;
+  --accent-text: #191a21;
+  --accent-soft: rgb(189 147 249 / 16%);
+  --danger: #ff5555;
+  --overlay: rgb(10 10 16 / 60%);
+  --shadow: rgb(0 0 0 / 45%);
+}
+
+[data-theme='ayu-dark'] {
+  color-scheme: dark;
+  --bg: #0b0e14;
+  --bg-sidebar: #0d1017;
+  --bg-header: #080a0f;
+  --bg-elevated: #131721;
+  --bg-hover: #1c212c;
+  --border: #1f2430;
+  --text: #bfbdb6;
+  --text-muted: #8a9199;
+  --accent: #e6b450;
+  --accent-text: #0b0e14;
+  --accent-soft: rgb(230 180 80 / 14%);
+  --danger: #f07178;
+  --overlay: rgb(0 0 0 / 65%);
+  --shadow: rgb(0 0 0 / 55%);
+}
+
+[data-theme='gruvbox-dark'] {
+  color-scheme: dark;
+  --bg: #282828;
+  --bg-sidebar: #1d2021;
+  --bg-header: #1d2021;
+  --bg-elevated: #32302f;
+  --bg-hover: #3c3836;
+  --border: #504945;
+  --text: #ebdbb2;
+  --text-muted: #a89984;
+  --accent: #fe8019;
+  --accent-text: #1d2021;
+  --accent-soft: rgb(254 128 25 / 15%);
+  --danger: #fb4934;
+  --overlay: rgb(0 0 0 / 55%);
+  --shadow: rgb(0 0 0 / 45%);
+}
